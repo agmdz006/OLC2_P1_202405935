@@ -1,0 +1,14 @@
+etapa,modelo,configuracion,tiempo_seg,accuracy,precision,recall,f1,roc_auc,TN,FP,FN,TP
+0_base_dummy,Dummy (Mayoritaria),most_frequent,0.0,0.6774,0.0,0.0,0.0,0.5,13998,0,6666,0
+1_basico,Regresión Logística,"C=1.0, cw=None",4.43,0.8167,0.7373,0.6709,0.7025,0.8881,12405,1593,2194,4472
+1_basico,Árbol de Decisión,"depth=10, leaf=10",2.42,0.8157,0.7208,0.6997,0.7101,0.8825,12191,1807,2002,4664
+1_basico,Random Forest,"n=60, depth=12",3.65,0.8238,0.7578,0.667,0.7095,0.8971,12577,1421,2220,4446
+2_limpieza,Regresión Logística,"C=1.0, cw=None",2.14,0.8268,0.7635,0.6712,0.7144,0.8996,12612,1386,2192,4474
+2_limpieza,Árbol de Decisión,"depth=10, leaf=10",2.14,0.8172,0.727,0.6938,0.71,0.882,12261,1737,2041,4625
+2_limpieza,Random Forest,"n=60, depth=12",3.06,0.8298,0.7626,0.6857,0.7221,0.904,12575,1423,2095,4571
+3_seleccion,Regresión Logística,"C=1.0, cw=None",1.49,0.8273,0.7624,0.6752,0.7161,0.8994,12595,1403,2165,4501
+3_seleccion,Árbol de Decisión,"depth=10, leaf=10",1.67,0.8159,0.7215,0.6991,0.7101,0.883,12199,1799,2006,4660
+3_seleccion,Random Forest,"n=60, depth=12",2.58,0.8316,0.7698,0.6818,0.7232,0.9053,12639,1359,2121,4545
+4_ingenieria_ajuste,Regresión Logística,"C=1.0, cw=balanced",5.9,0.8185,0.6808,0.8233,0.7453,0.9021,11425,2573,1178,5488
+4_ingenieria_ajuste,Árbol de Decisión,"depth=12, leaf=15, nodes=200",2.2,0.8179,0.7456,0.661,0.7008,0.8879,12495,1503,2260,4406
+4_ingenieria_ajuste,Random Forest,"n=100, depth=18, nodes=600",4.69,0.831,0.7701,0.6788,0.7216,0.9036,12647,1351,2141,4525
