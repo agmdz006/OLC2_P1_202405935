@@ -1,0 +1,16 @@
+# Entornos virtuales y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales del sistema y editor
+.DS_Store
+.vscode/
+
+# Carpeta auxiliar fuera de Proyecto1
+GhostPredict_Estudiantes/
+
+# Datos procesados pesados (se regeneran con integracion.py y caracteristicas.py)
+Proyecto1/data/processed/*.csv
