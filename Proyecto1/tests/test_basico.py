@@ -11,6 +11,8 @@ CARPETA_TESTS = os.path.dirname(os.path.abspath(__file__))
 CARPETA_PROYECTO = os.path.dirname(CARPETA_TESTS)
 CARPETA_SRC = os.path.join(CARPETA_PROYECTO, "src")
 
+if CARPETA_PROYECTO not in sys.path:
+    sys.path.insert(0, CARPETA_PROYECTO)
 if CARPETA_SRC not in sys.path:
     sys.path.insert(0, CARPETA_SRC)
 
