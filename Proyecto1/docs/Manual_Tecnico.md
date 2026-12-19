@@ -12,7 +12,6 @@ GhostPredict estima la probabilidad de que Pac-Man pierda al menos una vida dura
 
 * **Unidad de predicción:** Una observación de una partida identificada por la clave compuesta `(partida_id, turno)`.
 * **Variable objetivo (`pierde_vida`):** `1` si ocurre al menos una muerte en `(t, t+10]`; `0` en caso contrario. Esta etiqueta se conserva intacta y nunca se modifica ni se usa para derivar entradas.
-* **Alcance y limitaciones:** Los datos son sintéticos y provienen de un simulador 2D educativo con estrategias programadas (`aleatorio`, `recolector`, `evasivo`, `hibrido`); el modelo representa ese simulador y no jugadores humanos ni el videojuego comercial.
 
 ---
 
@@ -24,7 +23,6 @@ Se conservaron intactas las 6 fuentes originales en `data/raw/`. Antes de integr
 1. **Tabla base (`pacman_states.csv`):** 1 fila por `(partida_id, turno)`.
 2. **Aplanamiento de `ghost_states.csv`:** Las 4 filas por turno (`Blinky`, `Pinky`, `Inky`, `Clyde`) se filtraron individualmente, se renombraron con su prefijo (`blinky_x`, `blinky_y`, `blinky_dir`, `blinky_estado`, etc.) y se unieron horizontalmente por `(partida_id, turno)`.
 3. **Agregación causal de `game_events.csv`:** Se construyó la línea de tiempo ordenada por `(partida_id, turno)` y se calcularon conteos acumulados (`cumsum`) únicamente de eventos ya ocurridos (`turno_evento <= turno`), sin multiplicar filas ni mirar eventos futuros.
-4. **Unión de `games.csv` y `game_metadata.csv`:** Como tienen cardinalidad `1:1` por `partida_id`, se unieron con `LEFT JOIN` sobre `partida_id`. Se excluyeron de inmediato las 4 columnas futuras de `games.csv` (`turnos_finales`, `puntuacion_final`, `vidas_finales`, `resultado_final`).
 
 ### Resumen de trazabilidad
 | Métrica de integración | Resultado |

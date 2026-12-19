@@ -27,7 +27,7 @@ Permite verificar que los 6 archivos originales (`games.csv`, `game_metadata.csv
 * Resumen de trazabilidad de la integración.
 * Vista previa de los estados integrados.
 
-> *[Espacio para captura de pantalla de la Vista 1 — Datos]*
+
 
 ---
 
@@ -38,14 +38,13 @@ Muestra estadísticas y gráficas calculadas dinámicamente sobre el conjunto de
 * Histogramas comparativos por clase para variables numéricas (ej. `dist_bfs_amenaza_min`, `tiempo_poder`).
 * Matriz de correlaciones y botón para calcular el ranking cuantitativo de importancia de variables.
 
-> *[Espacio para captura de pantalla de la Vista 2 — Exploración]*
 
 ---
 
 ### Vista 3: Entrenamiento
 Permite elegir entre los 3 clasificadores supervisados (**Regresión Logística**, **Árbol de Decisión** y **Random Forest**), ajustar sus hiperparámetros y umbral de decisión, entrenar en vivo viendo la barra de progreso y tiempo transcurrido, y opcionalmente guardar el modelo recién entrenado como el modelo activo (`models/modelo_final.joblib`).
 
-> *[Espacio para captura de pantalla de la Vista 3 — Entrenamiento]*
+
 
 ---
 
@@ -57,7 +56,7 @@ Carga automáticamente el modelo activo (`models/modelo_final.joblib`) y la tabl
 * Tabla comparativa de las 4 etapas y los 3 modelos.
 * Botones para descargar los resultados en **`.CSV`** y el reporte completo en **`.PDF`**.
 
-> *[Espacio para captura de pantalla de la Vista 4 — Evaluación]*
+
 
 ---
 
@@ -69,7 +68,7 @@ Esta vista utiliza el modelo guardado en disco **sin necesidad de reentrenar**:
 4. Observa cómo el tablero `15x13` de la izquierda se actualiza en vivo (los fantasmas vulnerables se pintan en azul).
 5. Presiona **"Estimar riesgo de perder una vida"**.
 
-> *[Espacio para captura de pantalla de la Vista 5 — Predicción]*
+
 
 ---
 
