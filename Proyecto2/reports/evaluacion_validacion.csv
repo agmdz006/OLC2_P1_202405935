@@ -1,0 +1,7 @@
+algoritmo,configuracion,alpha,gamma,epsilon_min,decaimiento,agente,recompensa_prom,crecimiento_prom,salud_prom,agua_prom_mm,supervivencia_pct,dias_optimos_prom
+Q-Learning,C1_base,0.1,0.95,0.05,0.995,Q-Learning,475.61,172.73,99.94,368.0,100.0,82.91
+Q-Learning,C2_rapido,0.2,0.95,0.05,0.997,Q-Learning,479.84,174.01,99.94,369.25,100.0,84.18
+Q-Learning,C3_largo_plazo,0.05,0.98,0.02,0.996,Q-Learning,400.59,152.25,99.71,369.55,100.0,64.15
+SARSA,C1_base,0.1,0.95,0.05,0.995,SARSA,479.13,173.81,99.94,368.65,100.0,83.98
+SARSA,C2_rapido,0.2,0.95,0.05,0.997,SARSA,437.76,163.01,99.67,373.35,100.0,74.47
+SARSA,C3_largo_plazo,0.05,0.98,0.02,0.996,SARSA,465.89,170.78,99.52,378.95,100.0,81.18

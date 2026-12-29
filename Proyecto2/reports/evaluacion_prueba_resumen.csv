@@ -1,0 +1,6 @@
+agente,recompensa_prom,crecimiento_prom,salud_prom,agua_prom_mm,supervivencia_pct,dias_optimos_prom
+Aleatorio,-185.47,22.83,0.0,249.45,0.0,7.6
+riego fijo,-18.47,72.65,19.28,319.95,28.0,27.16
+riego por umbral,378.3,143.32,100.0,361.9,100.0,53.32
+Q-Learning,477.56,173.47,99.88,370.95,100.0,83.65
+SARSA,476.74,173.32,99.78,370.75,100.0,83.54
