@@ -64,7 +64,7 @@ pip install -r requirements.txt
 
 ## 4. Comandos de ejecución (Pipeline completo)
 
-Asegúrate de tener la copia original de los 6 archivos (`games.csv`, `game_metadata.csv`, `pacman_states.csv`, `ghost_states.csv`, `game_events.csv`, `maze_layouts.json`) dentro de `Proyecto1/data/raw/` y el entorno `.venv` activado:
+Primero hay que asegurarnos de tener la copia original de los 6 archivos (`games.csv`, `game_metadata.csv`, `pacman_states.csv`, `ghost_states.csv`, `game_events.csv`, `maze_layouts.json`) dentro de `Proyecto1/data/raw/` y el entorno `.venv` activado:
 
 ```bash
 # 1. Auditoría inicial de calidad en los datos crudos
@@ -104,7 +104,7 @@ Para lanzar la interfaz gráfica en Streamlit:
 streamlit run app.py
 ```
 
-Al abrir el navegador tendrás disponibles las 5 vistas:
+Al abrir el navegador tendremos disponibles las 5 vistas:
 1. **Datos:** Carga, validación de archivos, integración y resumen Antes/Después.
 2. **Exploración (EDA):** Gráficas dinámicas, correlaciones e importancia de variables sobre entrenamiento.
 3. **Entrenamiento:** Selección de modelo, hiperparámetros, ejecución en vivo y guardado opcional.
